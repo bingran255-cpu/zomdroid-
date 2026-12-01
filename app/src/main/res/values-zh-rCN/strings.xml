@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Zomdroid-</string>
+
+    <string name="percentage_format" translatable="false">%d%%</string>
+
+    <string name="legal_notice_title">法律声明</string>
+    <string name="legal_notice_message">本启动器为第三方工具，需要正版《僵尸毁灭工程》游戏文件才能运行。你必须拥有合法授权的游戏副本才能使用本软件。本启动器的开发者与原游戏创作者没有任何关联，对因使用本软件而产生的任何法律后果不承担责任。</string>
+
+    <string name="fragment_label_launcher">Zomdroid-</string>
+    <string name="fragment_label_new_game_instance">新建游戏实例</string>
+    <string name="fragment_label_settings">设置</string>
+    <string name="fragment_label_controller_config">手柄配置</string>
+    <string name="fragment_label_controls_editor">虚拟按键设置</string>
+    <string name="fragment_label_guide">指南</string>
+
+    <string name="controls_editor_instructions">在空白处长按可打开上下文菜单。完成后更改会自动保存</string>
+    <string name="controls_editor_add_element">添加控件</string>
+    <string name="control_element_scale">大小</string>
+    <string name="control_element_text">文字</string>
+    <string name="control_element_text_empty">空</string>
+    <string name="control_element_bindings">按键绑定</string>
+    <string name="control_element_select_binding">选择绑定</string>
+    <string name="control_element_binding_invalid">无效绑定</string>
+    <string name="control_element_opacity">透明度</string>
+    <string name="control_element_binding_left">左方向绑定</string>
+    <string name="control_element_binding_up">上方向绑定</string>
+    <string name="control_element_binding_right">右方向绑定</string>
+    <string name="control_element_binding_down">下方向绑定</string>
+    <string name="control_element_input_type_mnk">鼠标 &amp; 键盘</string>
+    <string name="control_element_input_type_gamepad">手柄</string>
+
+    <string name="game_instance_name">名称</string>
+    <string name="game_instance_preset">预设</string>
+    <string name="game_instance_files">游戏文件 (.zip)</string>
+    <string name="game_instance_browse_files_hint">浏览文件…</string>
+    <string name="game_instance_no_file_selected">未选择文件</string>
+    <string name="game_instance_name_invalid">名称无效</string>
+    <string name="game_instance_name_already_exists">名称已存在</string>
+    <string name="game_instance_unsupported_extension">仅支持 .zip 压缩包</string>
+
+    <string name="dialog_button_ok">确定</string>
+    <string name="dialog_button_accept">接受</string>
+    <string name="dialog_button_quit">退出</string>
+    <string name="dialog_button_view_guide">查看指南</string>
+    <string name="dialog_button_close">关闭</string>
+    <string name="dialog_button_confirm">确认</string>
+    <string name="dialog_button_cancel">取消</string>
+    <string name="dialog_title_delete_game_instance">删除游戏实例？</string>
+    <string name="dialog_title_info">信息</string>
+    <string name="dialog_close_game_title">返回菜单？</string>
+    <string name="dialog_close_game_message">返回启动器菜单？游戏将被关闭，您将回到应用主界面。</string>
+    <string name="dialog_title_fatal_error">严重错误</string>
+    <string name="dialog_title_creating_instance">正在创建游戏实例…</string>
+    <string name="dialog_title_instance_created">实例创建成功</string>
+    <string name="dialog_title_failed_to_create_instance">创建实例失败</string>
+    <string name="dialog_title_deleting_game_instance">正在删除游戏实例…</string>
+    <string name="dialog_title_instance_deleted">实例删除成功</string>
+    <string name="dialog_title_failed_to_delete_instance">删除实例失败</string>
+    <string name="dialog_title_installing_dependencies">正在安装依赖…</string>
+    <string name="dialog_title_dependencies_installed">依赖安装成功</string>
+    <string name="dialog_title_failed_to_install_dependencies">依赖安装失败</string>
+    <string name="dialog_title_donate">支持开发者</string>
+    <string name="dialog_title_game_files_missing">缺少游戏文件</string>
+    <string name="dialog_title_game_files_not_for_linux">已安装的文件不受支持</string>
+
+    <string name="installation_not_finished">安装未完成</string>
+    <string name="dependencies_not_installed">Zomdroid 依赖尚未安装</string>
+
+    <string name="settings_renderer">渲染器</string>
+    <string name="settings_vulkan_driver">Vulkan 驱动</string>
+    <string name="settings_resolution_scale">分辨率缩放</string>
+    <string name="settings_audio_api">音频 API</string>
+    <string name="settings_controller_config">打开手柄配置</string>
+    <string name="settings_jvm_args">JVM 参数</string>
+    <string name="settings_env_vars">环境变量</string>
+    <string name="settings_debug_mode">调试模式</string>
+
+    <string name="jvm_args_dialog_title">JVM 参数</string>
+    <string name="jvm_args_dialog_message">启动游戏时附加的 JVM 参数。每行一个参数。示例：\n-Xmx4g\n-XX:+UseZGC</string>
+    <string name="settings_env_vars_dialog_message">游戏启动前设置的环境变量。每行一个变量，格式为 KEY=VALUE。示例：\nMESA_DEBUG=1\nBOX64_LOG=3</string>
+
+    <string name="vulkan_driver_freedreno">Freedreno</string>
+    <string name="vulkan_driver_freedreno_message">Freedreno 是面向高通 Adreno GPU 的开源 Vulkan 驱动。推荐 Adreno 6xx 及更早的设备使用。</string>
+    <string name="vulkan_driver_freedreno_8xx_title">Freedreno 8xx（实验性）</string>
+    <string name="vulkan_driver_freedreno_8xx_message">面向 Adreno 8xx 系列 GPU（骁龙 8 Gen 2 及更新芯片）的实验性 Freedreno 驱动。仅当默认 Freedreno 驱动无法工作时再尝试。</string>
+    <string name="vulkan_driver_freedreno_840_title">Freedreno 840 v26</string>
+    <string name="vulkan_driver_freedreno_840_message">面向 Adreno 840 的 Freedreno 驱动变体，用于特定设备兼容；在其他 GPU 上可能出现问题。</string>
+    <string name="vulkan_driver_turnip_bbdd688_title">Turnip（bbdd688）</string>
+    <string name="vulkan_driver_turnip_bbdd688_message">Turnip 是面向 Adreno 7xx GPU 的社区 Vulkan 驱动。此构建面向 Adreno 7xx 系列（非 8 Gen 2），在支持的设备上可能提升性能。</string>
+    <string name="vulkan_driver_turnip_8gen2_title">Turnip（bbdd688, 8 Gen 2）</string>
+    <string name="vulkan_driver_turnip_8gen2_message">针对骁龙 8 Gen 2（Adreno 740）优化的 Turnip 驱动构建。仅请在对应硬件上使用。</string>
+    <string name="vulkan_driver_turnip_gmem_title">Turnip 25.1.3 GMEM</string>
+    <string name="vulkan_driver_turnip_gmem_message">带 GMEM 优化的 Turnip 25.1.3 构建，面向 Adreno 710。在骁龙 7xx 中端设备上可能提升性能。</string>
+
+    <string name="controller_config_enabled">启用外部手柄</string>
+    <string name="controller_config_overlay_controls">启用虚拟按键（触摸操控）</string>
+    <string name="controller_config_deadzone">摇杆死区</string>
+    <string name="controller_config_settings_title">设置</string>
+    <string name="controller_config_input_preview">输入预览</string>
+    <string name="controller_config_input_preview_idle">移动摇杆或按键试按以预览输入</string>
+    <string name="controller_config_button_mappings">按键映射</string>
+    <string name="controller_config_button_mappings_hint">点击映射项，然后按下手柄按键完成分配</string>
+    <string name="controller_config_axis_mappings">轴映射</string>
+    <string name="controller_config_axis_mappings_hint">点击映射项，然后移动摇杆或扳机完成分配</string>
+    <string name="controller_config_reset">恢复默认</string>
+    <string name="controller_config_state_down">按下</string>
+    <string name="controller_config_state_up">抬起</string>
+    <string name="controller_config_preview_button">%1$s：%2$s</string>
+    <string name="controller_config_preview_axes">LX %.2f  LY %.2f  RX %.2f  RY %.2f  LT %.2f  RT %.2f</string>
+    <string name="controller_config_press_to_bind">点击绑定</string>
+    <string name="controller_config_waiting_for_input">按下 %1$s 的输入…</string>
+    <string name="controller_config_mapped_to">%1$s → %2$s</string>
+    <string name="controller_config_capture_title">映射：%1$s</string>
+    <string name="controller_config_capture_button_instruction">按一个手柄按键…</string>
+    <string name="controller_config_capture_axis_instruction">移动摇杆或扳机…</string>
+
+    <string name="controller_config_physical_a">物理按键 A</string>
+    <string name="controller_config_physical_b">物理按键 B</string>
+    <string name="controller_config_physical_x">物理按键 X</string>
+    <string name="controller_config_physical_y">物理按键 Y</string>
+    <string name="controller_config_physical_lb">物理按键 LB</string>
+    <string name="controller_config_physical_rb">物理按键 RB</string>
+    <string name="controller_config_physical_back">物理 Back/Select</string>
+    <string name="controller_config_physical_start">物理 Start</string>
+    <string name="controller_config_physical_l3">物理 L3</string>
+    <string name="controller_config_physical_r3">物理 R3</string>
+    <string name="controller_config_physical_dpad_up">十字键 上</string>
+    <string name="controller_config_physical_dpad_down">十字键 下</string>
+    <string name="controller_config_physical_dpad_left">十字键 左</string>
+    <string name="controller_config_physical_dpad_right">十字键 右</string>
+    <string name="controller_config_axis_left_x">左摇杆 X 输出</string>
+    <string name="controller_config_axis_left_y">左摇杆 Y 输出</string>
+    <string name="controller_config_axis_right_x">右摇杆 X 输出</string>
+    <string name="controller_config_axis_right_y">右摇杆 Y 输出</string>
+    <string name="controller_config_axis_left_trigger">左扳机输出</string>
+    <string name="controller_config_axis_right_trigger">右扳机输出</string>
+
+    <string name="nav_menu_controls_editor">虚拟按键设置</string>
+    <string name="nav_menu_manage_storage">管理存储</string>
+    <string name="control_element_delete">删除控件</string>
+    <string name="control_element_input_type">输入类型</string>
+    <string name="control_element_stick_binding">摇杆绑定</string>
+    <string name="control_element_icon">图标</string>
+
+    <string name="game_instance_manage_storage">管理存储</string>
+    <string name="game_instance_delete">删除</string>
+
+    <string name="app_aborted">应用遇到意外问题，已强制关闭</string>
+    <string name="share_logs">分享日志文件</string>
+
+    <string name="delete_game_instance">与此实例关联的所有游戏文件和数据（存档、MOD、服务器列表等）将被永久删除</string>
+    <string name="game_files_missing">请确保 ProjectZomboid64 位于安装所用 .zip 压缩包的首层目录，不要嵌套在文件夹里。可参照指南确认文件打包方式正确</string>
+    <string name="game_files_not_for_linux">需要 Project Zomboid 的 Linux 版本文件。可参照指南确认下载的是正确的文件</string>
+</resources>
