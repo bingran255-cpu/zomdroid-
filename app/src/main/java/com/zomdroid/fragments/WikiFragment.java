@@ -13,14 +13,20 @@ import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 
+import java.util.Locale;
+
 public class WikiFragment extends Fragment {
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
         Context context = requireContext();
 
+        String wikiFile = "index.html";
+        if (Locale.getDefault().getLanguage().equals(Locale.CHINESE.getLanguage())) {
+            wikiFile = "index_zh.html";
+        }
         WebView webView = new WebView(context);
-        webView.loadUrl("file:///android_asset/wiki/index.html");
+        webView.loadUrl("file:///android_asset/wiki/" + wikiFile);
 
         TypedValue typedValue = new TypedValue();
         context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
