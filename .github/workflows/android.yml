@@ -26,7 +26,10 @@ jobs:
           java-version: '17'
           cache: 'gradle'
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        run: |
+          # Accept SDK licenses so Gradle can auto-download required platforms/build-tools.
+          # Replaces android-actions/setup-android@v3, which fails on the removed legacy 'tools' package.
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses
       - name: Install NDK
         run: |
           echo "y" | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --install "ndk;28.0.13004108"
