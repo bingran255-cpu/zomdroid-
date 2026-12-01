@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki</title>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            body {
+                color: #E2E2E9;
+            }
+
+            a {
+                color: #8AB4F8;
+            }
+        }
+
+        details > summary {
+            font-style: italic;
+        }
+
+        p + details,
+        div + details,
+        body > details {
+            margin-top: 1em;
+        }
+
+        .details-content {
+            padding-top: 0.5em;
+        }
+    </style>
+</head>
+<body>
+<ul>
+    <li>
+        <a href="#how-to-get-game-files">如何获取游戏文件？</a>
+        <ol>
+            <li><a href="#download-game-files">从官方渠道下载游戏文件</a></li>
+            <li><a href="#add-files-to-archive">将文件加入 .zip 压缩包</a></li>
+            <li><a href="#copy-archive-to-device">将 .zip 压缩包复制到手机</a></li>
+        </ol>
+    </li>
+</ul>
+
+<hr>
+
+<section id="how-to-get-game-files">
+    <h2>如何获取游戏文件？</h2>
+    <section id="download-game-files">
+        <h3>1. 从官方渠道下载游戏文件</h3>
+        <details>
+            <summary>Steam 教程</summary>
+            <div class="details-content">
+                Zomdroid 需要 Linux 版的《僵尸毁灭工程》文件才能运行。如果你使用的是 Linux，
+                直接在 Steam 客户端里正常下载游戏即可。如果你使用的是 Windows 或 macOS，请按照以下步骤操作：
+                <ol>
+                    <li>打开 Steam 控制台。一种方法是在浏览器地址栏输入 <i>steam://open/console</i>
+                    </li>
+                    <li>输入以下命令：<i>download_depot 108600 108603</i>。这会下载最新版稳定版
+                        （Linux）的《僵尸毁灭工程》。如果要下载指定版本，还需要提供 manifest id。
+                        例如，下载 2025 年 3 月 24 日的测试版，使用：<i>download_depot
+                            108600 108603 2006259071304963476</i>。你可以在
+                        <a href=https://steamdb.info/depot/108603/manifests/>SteamDB</a>
+                        网站（与 Steam 和 Valve 无官方关联）查看所有 manifest 列表。
+                        <b>Steam 只允许下载属于当前激活分支的 manifest。例如，如果你要下载 Build 42 分支的文件，必须先在 Steam 游戏属性中切换到 Unstable（测试版）分支。</b>
+                    </li>
+                    <img src="steam_console.png" style="width: 100%; height: auto;">
+                </ol>
+            </div>
+        </details>
+    </section>
+    <section id="add-files-to-archive">
+        <h3>2. 将文件加入 .zip 压缩包</h3>
+        <p>Zomdroid 要求 .zip 压缩包中游戏文件位于首层目录，不能嵌套在文件夹里。</p>
+        <details>
+            <summary>Steam 教程</summary>
+            <div class="details-content">
+                进入包含游戏文件的文件夹（即 ProjectZomboid64 可执行文件所在的文件夹）。
+                在 Linux 上，路径通常为 <i>~/.local/share/Steam/steamapps/common/ProjectZomboid/projectzomboid</i>。
+                在 Windows 或 macOS 上，请记下上一步控制台输出中的 depot 下载目录。例如 Windows 上通常是
+                <i>C:\Program Files
+                (x86)\Steam\steamapps\content\app_108600\depot_108603\projectzomboid</i>。
+                选中全部文件（Ctrl + A，macOS 上是 Command + A），然后将其压缩为 .zip 包。
+            </div>
+        </details>
+    </section>
+    <section id="copy-archive-to-device">
+        <h3>3. 将 .zip 压缩包复制到手机</h3>
+        将上一步得到的 .zip 压缩包复制到手机上的任意文件夹。之后可以用该文件创建新的游戏实例。游戏实例创建完成后，可以删除 .zip 压缩包以释放空间。
+    </section>
+</section>
+</body>
+</html>
